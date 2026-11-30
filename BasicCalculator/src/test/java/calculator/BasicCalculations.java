@@ -15,7 +15,7 @@ import org.testng.annotations.Test;
 
 
 public class BasicCalculations {
-	
+ //inside class
 	WebDriver driver;
 	By num1 = By.xpath("//input[@id=\"number1Field\"]");
 	By num2 = By.xpath("//input[@id=\"number2Field\"]");
